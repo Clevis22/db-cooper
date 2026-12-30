@@ -1,0 +1,14 @@
+# Research rounds
+
+| Round | Question | Result |
+|---|---|---|
+| [01 · What the released FBI file is](01-corpus-map.md) | How big is the public D.B. Cooper file, what is in it, and which mirror files map to which Vault parts? | Vault file is 123 parts, 2.61 GB, 44,755 pages; archive.org mirror mislabels early files (Parts 02–07 are byte-identical copies of Vault Parts 08–13); Vault Parts 01–07 are not in the mirror. |
+
+Reserve each new round number in a GitHub issue. Keep earlier reports intact and add a correction when evidence changes.
+
+## Format
+
+- File name: `research/NN-slug.md`, numbered from 01.
+- Lead with a **bold paragraph** that states the finding and its limit.
+- Then a findings table with the evidence and its limits, the "what this changes / what it does not settle" section, and lists for **checked without a match**, **blocked**, and **not checked**.
+- Close by stating that no outside contacts, orders or fees were made, and name any image or file not committed.
