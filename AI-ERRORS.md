@@ -1,6 +1,6 @@
 # AI error register
 
-No prospective rounds have been scored yet; Round 02 has four corrections logged (AI-001–AI-004: one pre-publication OCR fix and three caught by review). An incomplete log is not evidence of perfect accuracy.
+Round 02 has four corrections logged (AI-001–AI-004: one pre-publication OCR fix and three caught by review), and Round 03 adds AI-005 (a Round 02 announcement-attribution error caught while checking Round 02 follow-up items). No prospective rounds have been scored yet. An incomplete log is not evidence of perfect accuracy.
 
 Log material errors even if caught before merge. A material error changes a claim, locator, interpretation, search result or decision. A disagreement between historical records belongs in the [case register](CASE.md); misrepresenting that disagreement belongs here. Link both if applicable.
 
@@ -77,4 +77,18 @@ Evidence: Q60–Q63 “were photographed and will be returned with the results o
 Impact: Return is not established by this report. Serial matches unchanged; DC-01 and DC-02 remain open.
 Correction PR / revision / independent recheck: PR #5, AI-004 correction commit; human review pending.
 Prevention: Preserve verb tense in custody summaries. Check for a dated transfer or receipt before recording a planned return as completed.
+```
+
+### AI-005
+
+```text
+ID / round / issue / first affected revision: AI-005 / Round 02 and Round 03 / #4, #6 / 8e88342 (Round 01 C02/DC-c3 attribution; carried into Round 02 at 3d46e99; Round 03 main baseline: 4889a9c)
+Status: corrected
+Type: mistaken linkage (record attribution)
+Original claim and public locator: Round 02's C02/E02 rows and report described "Dec 1971 announcements" of the ransom list in Vault Parts 01, 02 and 08 and listed an "earlier OCR announcement" in Part 06; Round 02 said the Parts 01–02, 06 and 08 announcement/clipping images were not read.
+How detected and by whom (agent, human, script): Agent image check of the cited parts during Round 02 follow-up work, 2026-12-30.
+Evidence for the correction or dismissal: Part 08 p. 36 is an 8 Dec 1971 FBI NITEL teletype transmitting the Attorney General / Director Hoover press release ("RANSOM LIST," THIRTY FOUR PAGES IN LENGTH); Part 08 p. 73 is a San Diego Union clipping dated 30 Dec 1971. Part 06 pp. 2 and 12 are FBI FD-350 mounts of The Oregon Journal (Portland) clippings about publishing the list; the year digits on the mounts are partly cut, but the article text dates them two years after the hijacking (Thanksgiving Day start; p. 12 refers to a Tuesday — 27 Nov 1973 was a Tuesday), so they are 1973 reproductions, not Dec 1971 announcements. Part 06 pp. 3–6, 8–9, 13–14 are reproduced list pages. Part 01 pp. 7–8 (Feb 1972 / Jan 1972 magazine pages) and Part 02 p. 8 (13 Apr 1972 clipping) are not list announcements.
+Impact on other claims, datasets and reports: C02 and E02 wording corrected; DC-c3 closed as consistent (both sides image-verified as 34 pages). The list's location (Part 55) and the four serial matches are unchanged.
+Correction PR / revision / independent recheck: Round 03 PR; human recheck pending.
+Prevention step and how to test it: Date and identify a clipping from its own mount and article text on the page image before assigning it to an announcement year or a part. Test: re-read Part 06 p. 2 and p. 12 mounts and the Part 08 p. 36 header without OCR.
 ```
