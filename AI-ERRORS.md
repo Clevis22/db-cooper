@@ -82,7 +82,7 @@ Prevention: Preserve verb tense in custody summaries. Check for a dated transfer
 ### AI-005
 
 ```text
-ID / round / issue / first affected revision: AI-005 / Round 02 and Round 03 / #4, #6 / 1423857 (main when Round 03 started)
+ID / round / issue / first affected revision: AI-005 / Round 02 and Round 03 / #4, #6 / 8e88342 (Round 01 C02/DC-c3 attribution; carried into Round 02 at 3d46e99; Round 03 main baseline: 4889a9c)
 Status: corrected
 Type: mistaken linkage (record attribution)
 Original claim and public locator: Round 02's C02/E02 rows and report described "Dec 1971 announcements" of the ransom list in Vault Parts 01, 02 and 08 and listed an "earlier OCR announcement" in Part 06; Round 02 said the Parts 01–02, 06 and 08 announcement/clipping images were not read.
