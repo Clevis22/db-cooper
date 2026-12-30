@@ -14,3 +14,6 @@ about: One evidentiary question to settle from the public record
 
 ## Limits and conduct
 <!-- Public records only. No contacting people or archives, no fees. No naming private individuals. Keep private working files off GitHub. -->
+
+## AI evaluation plan
+<!-- Before searching: task, tools, fixed page sample including non-hits, fields, matching rule, material error definition and planned human check. -->

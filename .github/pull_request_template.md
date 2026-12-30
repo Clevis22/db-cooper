@@ -8,3 +8,6 @@
 - [ ] Staged files contain no page images, PDFs or private working material, and no personal details about private or living people.
 
 <!-- Stop for owner review. Use Closes #N only if the entire issue is answered. -->
+
+## AI evaluation (research rounds from Round 02)
+- [ ] Link the draft revision, scorecard, human checks or pending items, and any error IDs. Distinguish corrections from the original result.
