@@ -16,4 +16,8 @@ Stable `S` numbers for records and finding aids cited in round reports. Links ar
 
 ### S004
 
-**Derived per-part manifest, this repository.** [`sources/fbi-vault-parts.csv`](fbi-vault-parts.csv): part number, Vault PDF bytes (read from each Vault part page), page count (Vault PDF for Parts 01–07; Internet Archive page-number metadata for Parts 08–123), Vault URL, mirror filenames. Built 2026-12-29 from S001–S003. It is a research aid, not a record.
+**Derived per-part manifest, this repository.** [`sources/fbi-vault-parts.csv`](sources/fbi-vault-parts.csv): part number, Vault PDF bytes (read from each Vault part page), page count (Vault PDF for Parts 01–07; Internet Archive page-number metadata for Parts 08–123), Vault URL, mirror filenames. Built 2026-12-29 from S001–S003. It is a research aid, not a record.
+
+### S005
+
+**FBI Vault Parts 55, 70 and 97 (working PDF copies).** Downloaded for Round 02 from the Internet Archive components of S003 that match the Vault parts by exact byte size (see [S004](sources/fbi-vault-parts.csv)): Part 55 (`D.B. Cooper Part 55 of 55.pdf`, 13,237,777 bytes, 241 pp.), Part 70 (`D.B. Cooper Part 70 of 70.pdf`, 20,992,271 bytes, 352 pp.), Part 97 (`D.B. Cooper Skyjacking Part 97.pdf`, 18,255,063 bytes, 352 pp.). Read on page images 2026-12-29: Part 55 pp. 158–192 (29 Nov 1971 ransom-list cover letter + printed list pp. 1–34); Part 70 pp. 175 and 182 (18 Mar 1980 Lab report); Part 97 pp. 21 and 100 (4 Nov 1982 letter; 1986 physical inventory). Working PDFs and page renders remain in git-ignored `private/`.
