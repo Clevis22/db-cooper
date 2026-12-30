@@ -1,0 +1,14 @@
+# Local-only working copies (OCR text, downloaded PDFs, page images, notes)
+/private/
+/inbox/
+/exports/
+*.pdf
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+.env
+.DS_Store
+Thumbs.db
+node_modules/
