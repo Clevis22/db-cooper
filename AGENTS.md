@@ -27,3 +27,7 @@
 8. Update `SOURCES.md`, `CASE.md`, `OPEN-QUESTIONS.md` and the research index in the same PR. Note what a round supersedes.
 9. Commit links, derived tables and short quotations only. Do not commit page images or large extractions unless the owner has cleared them. Keep working copies in the git-ignored `private/`.
 10. Open a PR and stop for the owner's review. Use `Closes #N` only when the whole issue is answered; otherwise `Related to #N`. Never push research directly to `main`, merge, or enable auto-merge without explicit approval.
+
+## AI-assisted rounds
+
+From Round 02, follow the [methodology](METHODOLOGY.md) and [evaluation protocol](AI-EVALUATION.md). Define the sample before searching, preserve the first reviewable revision, include the scorecard and log material [errors](AI-ERRORS.md). Never count model agreement or merge approval as independent source verification.

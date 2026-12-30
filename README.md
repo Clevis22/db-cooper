@@ -1,6 +1,20 @@
-# D. B. Cooper — public-record research
+# D.B. Cooper — an AI-assisted investigation
 
-A source-cited research log on the 24 November 1971 hijacking of Northwest Orient Airlines Flight 305. We run numbered evidence rounds against the released FBI file and other public records to see how far public data alone can go. It is a research log, not a suspect theory and not an accusation against anyone.
+**What does the surviving evidence establish about the hijacking of Northwest Orient Flight 305 on November 24, 1971? Where do records disagree, and which familiar claims hold up?**
+
+We may never know who Cooper was. Identifying him is not the goal. We start with a document, object, statement or measurement, never a suspect. We trace claims back to their sources, look for overlooked connections and explain what would resolve a disagreement. Showing that an apparently precise claim rests on an estimate is a useful result, even if we cannot improve the estimate.
+
+## An AI research proof of concept
+
+Can an AI agent help a human researcher audit a large historical archive without losing track of where each claim came from? We test that question alongside the case. Agents can search scans, compare accounts, write analysis code and draft findings. **AI output is never evidence.** A second model agreeing with the first is not independent corroboration.
+
+Human reviewers can inspect the sources, challenge interpretations and request corrections before the owner approves a merge. We record what people actually checked separately from approval. Missed evidence, false alarms and corrections count toward the evaluation, not just successful searches.
+
+## Research plan
+
+- [Roadmap](ROADMAP.md) — seven phases, the next investigation and two final reports.
+- [Methodology](METHODOLOGY.md) — how to test a claim and resolve a discrepancy.
+- [AI evaluation](AI-EVALUATION.md) · [Error register](AI-ERRORS.md) — what we measure and how to challenge a result.
 
 ## Start here
 
@@ -12,14 +26,10 @@ A source-cited research log on the 24 November 1971 hijacking of Northwest Orien
 
 ## The public corpus at a glance
 
-The FBI Vault's D. B. Cooper file is **123 PDF parts**, **2,608,545,957 bytes** (2.61 GB), about **44,755 page images** — seven small opening parts (Parts 01–07, 161 pages) and 116 larger parts (Parts 08–123, 44,594 pages). The Internet Archive's `D.B.Cooper` mirror supplies OCR text for the bulk of the file, but its early file names do not match the Vault's numbering: its "D.B. Cooper 02–07" are byte-identical copies of Vault Parts 08–13, and the current Vault Parts 01–07 are not in the mirror at all. Full reconciliation, with the per-part manifest, is in [Round 01](research/01-corpus-map.md). **Always cite Vault part numbers and PDF pages, not mirror file names.**
+The FBI Vault's D. B. Cooper file is **123 PDF parts**, **2,608,545,957 bytes** (2.61 GB), about **44,755 page images** — seven small opening parts (Parts 01–07, 161 pages) and 116 larger parts (Parts 08–123, 44,594 pages). The Internet Archive's `D.B.Cooper` mirror supplies OCR text for the bulk of the file, but its early file names do not match the Vault's numbering: its "D.B. Cooper 02–07" are byte-identical copies of Vault Parts 08–13, and the current Vault Parts 01–07 have no individual size matches in the mirror; coverage by two older scans remains unresolved. Full reconciliation, with the per-part manifest, is in [Round 01](research/01-corpus-map.md). **Always cite Vault part numbers and PDF pages, not mirror file names.**
 
 ## How we work
 
-One question per GitHub issue; branch from `main` as `research/NN-slug`; add `research/NN-topic.md` that leads with the finding; update the case file, source register and open questions in the same PR; open the PR and stop for the owner's review. See [research rules](AGENTS.md).
-
-**Evidence first, not suspect first.** Every round starts from an item of evidence in [EVIDENCE.md](EVIDENCE.md) — a document, an object, a statement, an image or a technical record — and works outward: what the record says, who handled it, where accounts disagree. A named suspect is never the starting point; a person enters only where a record names them. Findings are labelled documented / reported / inference / not supported, and conflicts between sources are logged as `DC` numbers.
-
-**Evidence rules in one line:** primary record first; say what the record says, what we read from it, and what we infer; mark unread and illegible fields; preserve contradictions; log checked-without-match, blocked and not-checked lists.
+One question per issue, one numbered report per research PR. Use public records only. No outreach, paid requests, private personal details or accusations. See the [research rules](AGENTS.md) for citations, privacy and review.
 
 **Rights:** FBI records are U.S. government works in the public domain. This repo commits links, derived tables and short quotations, not page images. Text written here is CC BY 4.0; quoted third-party material remains its owners'.
