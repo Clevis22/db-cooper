@@ -1,0 +1,19 @@
+# Source register
+
+Stable `S` numbers for records and finding aids cited in round reports. Links are locators; access dates say when we pulled them. Nothing here is a claim of ownership, and no page images are committed.
+
+### S001
+
+**FBI Vault — D. B. Cooper (file index).** Federal Bureau of Investigation, The Vault FOIA library, <https://vault.fbi.gov/D-B-Cooper%20>. Lists 123 parts ("D.B. Cooper Part 01" … "Part 123") across four listing pages (`?b_start:int=0/40/80/120`), no gaps in numbering. Case summary on the index page. Accessed 2026-12-29. The index pages sit behind a browser check: plain curl returns HTTP 403; a browser session loads them.
+
+### S002
+
+**FBI Vault — D. B. Cooper Parts 01–07 (PDFs).** Downloaded from the Vault's part view pages, 2026-12-29. These seven parts together are 161 page images: Part 01 (35 pp, 4,167,160 bytes), Part 02 (22 pp, 5,189,215), Part 03 (23 pp, 4,333,369), Part 04 (25 pp, 4,894,303), Part 05 (6 pp, 826,943), Part 06 (25 pp, 4,020,717), Part 07 (25 pp, 4,115,769). Part 01 opens with the bureau's FOI/PA cover sheet ("SUBJECT: D. B. COOPER", "UNKNOWN SUBJECT; HIJACKING OF NORTHWEST AIRLINES FLIGHT 305 PORTLAND, OREGON 11/24/71") and a December 1971 announcement of the "ransom list". Text layers: Part 01 is clean enough to search; Parts 02–07 are heavily garbled OCR and must be read from page images. Access date 2026-12-29.
+
+### S003
+
+**Internet Archive — "D. B. Cooper" (nsia-fbi-files).** <https://archive.org/details/D.B.Cooper> (metadata: <https://archive.org/metadata/D.B.Cooper>). Public Domain Mark 1.0 upload of the FBI file: 124 PDF components with Internet Archive OCR (`*_djvu.txt`, `*_page_numbers.json`, `*_scandata.xml`). Its parts 08–123 match the Vault's Parts 08–123 by exact byte size; its legacy names do not (see Round 01). Accessed 2026-12-29.
+
+### S004
+
+**Derived per-part manifest, this repository.** [`sources/fbi-vault-parts.csv`](fbi-vault-parts.csv): part number, Vault PDF bytes (read from each Vault part page), page count (Vault PDF for Parts 01–07; Internet Archive page-number metadata for Parts 08–123), Vault URL, mirror filenames. Built 2026-12-29 from S001–S003. It is a research aid, not a record.

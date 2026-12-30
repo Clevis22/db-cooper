@@ -7,6 +7,14 @@
 - No one is named as Cooper on this repo's authority. Named individuals appear only as they appear in official files or published reporting, attributed to that source. Do not add addresses, relations or other personal details of private or living people.
 - Do not speculate about living people. Do not publish composite images or reconstructions that could identify a private individual.
 
+## Evidence-first questions
+
+- Every round starts from an item of evidence — an `E` number in [EVIDENCE.md](EVIDENCE.md), or a specific record locator — and works outward: what it is, what the record says about it, who handled it, what was done to it, where accounts disagree.
+- Do **not** start a round from a named suspect, a suspect theory, a lead from a forum or a documentary's favourite candidate. That inverts the reasoning and invites confirmation bias. A person enters the file only where a record names them, and is then described as "named in the record", not as "a suspect".
+- Track each evidence item's status honestly (`to locate` / `index hit (OCR)` / `read` / `reported`) and update the row when a round changes it.
+- Log conflicts between two sources in the discrepancy register with a `DC` number and both locators. Do not resolve a conflict by preference; say which side is image-verified and which is not.
+- Keep speculation out of the claim ledger. If a claim circulates but no record supports it, put it in a "not supported by any record we have read" note, not in the ledger.
+
 ## Evidence standards
 
 1. Before starting a round, read `CASE.md`, `SOURCES.md`, `OPEN-QUESTIONS.md`, the issue and prior rounds. Claim one question per issue, reserve a round number, branch from updated `main` as `research/NN-slug`.
