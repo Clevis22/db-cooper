@@ -1,6 +1,6 @@
 # AI error register
 
-Round 02 has four corrections logged (AI-001–AI-004: one pre-publication OCR fix and three caught by review), and Round 03 adds AI-005 (a Round 02 announcement-attribution error caught while checking Round 02 follow-up items). Round 04 adds AI-006 and AI-007 (both caught before the first draft). No prospective rounds have been scored yet. An incomplete log is not evidence of perfect accuracy.
+Round 02 has four corrections logged (AI-001–AI-004: one pre-publication OCR fix and three caught by review), and Round 03 adds AI-005 (a Round 02 announcement-attribution error caught while checking Round 02 follow-up items). Round 04 adds AI-006 and AI-007 (caught before the first draft) and AI-008 (caught in PR review). No prospective rounds have been scored yet. An incomplete log is not evidence of perfect accuracy.
 
 Log material errors even if caught before merge. A material error changes a claim, locator, interpretation, search result or decision. A disagreement between historical records belongs in the [case register](CASE.md); misrepresenting that disagreement belongs here. Link both if applicable.
 
@@ -101,7 +101,7 @@ Status: corrected
 Type: OCR
 Original claim and public locator: Before image checks, the mirror text layer supplied dates that did not match the page images: FD-302 dictated date read "2/29/80" on Part 96 p. 336 vs image "2/19/80"; report dates/years read "February 3, 1986" / "March 18, 1986" on copies in Parts 43, 66 and 96 vs images "1980"; Part 43 p. 422 year glyph is damaged.
 How detected and by whom (agent, human, script): Agent image inspection of rendered pages and crops, 2026-12-30, before drafting.
-Evidence for the correction or dismissal: Page images at Part 96 pp. 336, 338, 339 (date dictated 2/19/80); Part 43 pp. 422–423; Part 66 p. 324; Part 96 p. 342; Part 70 pp. 175, 182; Part 44 pp. 4–5 (all 18 Mar 1980 / received 3 Feb 1980).
+Evidence for the correction or dismissal: Page images at Part 96 pp. 336, 338, 339 (date dictated 2/19/80); Part 43 pp. 422–423; Part 66 p. 324; Part 96 p. 342; Part 70 pp. 175, 182; Part 44 pp. 4–5 (clean copies: 18 Mar 1980 / received 3 Feb 1980; Part 43 p. 422 year damaged).
 Impact on other claims, datasets and reports: No published claim affected — the draft uses only image-verified dates. The OCR date traps are recorded so later searches do not cite "1986" or "2/29/80".
 Correction PR / revision / independent recheck: This Round 04 PR; independent human recheck pending.
 Prevention step and how to test it: Treat mirror OCR dates as search aids only; read the date and year on the page image from a clean duplicate copy. Test: re-read the dictated date on Part 96 pp. 336–339 and the received year on Part 66 p. 324 without OCR.
@@ -119,4 +119,18 @@ Evidence for the correction or dismissal: Part 96 p. 15 image (1973 clipping) vs
 Impact on other claims, datasets and reports: No published claim affected; page locators in Round 04 use the per-page `_text.pdf` and image checks. hOCR page-index offsets are not used for page citations.
 Correction PR / revision / independent recheck: This Round 04 PR; independent human recheck pending.
 Prevention step and how to test it: Do not map search-text character offsets to scan pages for citation; use the mirror `_text.pdf` per-page text or render the candidate page image before citing a page. Test: confirm the 20 Feb 1980 teletype on Part 96 pp. 302 and 307 images.
+```
+
+### AI-008
+
+```text
+ID / round / issue / first affected revision: AI-008 / Round 04 / #8 / 9692a01
+Status: corrected
+Type: verification status and overstatement of evidence
+Original claim and public locator: CASE.md C08 and DC-01 treated Part 96 p. 340 as image-read. Round 04 also overstated the damaged year on Part 43 p. 422, actual delivery times, Q58 return and the scope of negative searches.
+How detected and by whom (agent, human, script): Agent PR review against the source table, coverage log and Part 96 p. 290 image.
+Evidence for the correction or dismissal: Part 96 pp. 336–339 were image-read, p. 340 text-layer only. Part 96 p. 290 gives an ETA; Part 70 p. 194 gives a date. Part 96 pp. 341, 344 describe return arrangements, not delivery. No intake record was located in the search; existence elsewhere is unknown.
+Impact on other claims, datasets and reports: Qualified the report, registers, index and PR summary. Provenance unchanged; DC-01 remains open. Original sample log preserved.
+Correction PR / revision / independent recheck: PR #9 review follow-up; independent human check pending.
+Prevention step and how to test it: Compare each cited page with the image log, mark damaged fields separately, and check custody verbs against the exact wording before publication.
 ```
