@@ -8,6 +8,7 @@ Reserve each new round number in a GitHub issue. Keep earlier reports intact and
 
 ## Format
 
+- Begin with the evidence item (an `E` number from [EVIDENCE.md](../EVIDENCE.md)) and its status; never with a suspect name.
 - File name: `research/NN-slug.md`, numbered from 01.
 - Lead with a **bold paragraph** that states the finding and its limit.
 - Then a findings table with the evidence and its limits, the "what this changes / what it does not settle" section, and lists for **checked without a match**, **blocked**, and **not checked**.
