@@ -1,6 +1,6 @@
 # AI error register
 
-No prospective rounds have been scored yet; Round 02 has three corrections logged (AI-001–AI-003: one pre-publication OCR fix and two caught by review). An incomplete log is not evidence of perfect accuracy.
+No prospective rounds have been scored yet; Round 02 has four corrections logged (AI-001–AI-004: one pre-publication OCR fix and three caught by review). An incomplete log is not evidence of perfect accuracy.
 
 Log material errors even if caught before merge. A material error changes a claim, locator, interpretation, search result or decision. A disagreement between historical records belongs in the [case register](CASE.md); misrepresenting that disagreement belongs here. Link both if applicable.
 
@@ -63,4 +63,18 @@ Evidence for the correction or dismissal: AI-EVALUATION.md defines reading accur
 Impact on other claims, datasets and reports: Scorecard now marks independent reading accuracy and human citation support unmeasured; treats the three records as records, not independent readings; adds research/02-sample-log.md with page-level OCR/text-layer results for the 40-page fixed sample before human review; unchanged serial comparison.
 Correction PR / revision / independent recheck: This Round 02 PR, second commit; human review still pending.
 Prevention step and how to test it: Do not label cross-document agreement as reading accuracy; state the denominator and who measured it; preserve agent page-level sample results (including no-hits) in the repo before human feedback. Test: check every scorecard row has an explicit measured/unmeasured/pending label and a denominator.
+```
+
+### AI-004
+
+```text
+ID / round / issue / first affected revision: AI-004 / Round 02 / #4 / 3d46e99
+Status: corrected
+Type: interpretation (custody)
+Original claim and public locator: The documents table said the bills were photographed and returned with fingerprint results (Part 70 p. 175).
+How detected and by whom: Second agent review of ab9e9f5, https://github.com/Clevis22/db-cooper/pull/5#pullrequestreview-6554385469
+Evidence: Q60–Q63 “were photographed and will be returned with the results of the fingerprint examination.” Only photography is described as completed.
+Impact: Return is not established by this report. Serial matches unchanged; DC-01 and DC-02 remain open.
+Correction PR / revision / independent recheck: PR #5, AI-004 correction commit; human review pending.
+Prevention: Preserve verb tense in custody summaries. Check for a dated transfer or receipt before recording a planned return as completed.
 ```

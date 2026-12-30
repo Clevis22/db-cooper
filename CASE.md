@@ -40,8 +40,8 @@ Items **documented in file** so far (Round 01 readings were OCR/text-layer only;
 
 | ID | Conflict | Side A | Side B | Status |
 |---|---|---|---|---|
-| DC-01 · Custody dates, Q60–Q63 | Lab report says "Specimens received February 3, 1980" (Part 70 pp. 175, 182, image-verified; duplicate copies) | 1982 letter says "On February 10, 1980, approximately 290 $20 bills were located in the sand of the Columbia River" (Part 97 p. 21, image-verified) | open — receipt precedes discovery by seven days; needs a submission/receipt record or explanation; do not resolve by preference |
-| DC-02 · Year the money was recovered | 1980 Lab report and 1982 letter place the find/receipt in February 1980 (Part 70 p. 175; Part 97 p. 21, both image-verified) | 1986 physical inventory says "money recovered … in 1981" (Part 97 p. 100, image-verified) | open — both readings image-verified; needs another record naming the recovery date for this inventory; do not resolve by preference |
+| DC-01 | Custody dates, Q60–Q63 | Lab report says "Specimens received February 3, 1980" (Part 70 pp. 175, 182, image-verified; duplicate copies) | 1982 letter says "On February 10, 1980, approximately 290 $20 bills were located in the sand of the Columbia River" (Part 97 p. 21, image-verified) | open — receipt precedes discovery by seven days; needs a submission/receipt record or explanation; do not resolve by preference |
+| DC-02 | Year the money was recovered | 1980 Lab report and 1982 letter place the find/receipt in February 1980 (Part 70 p. 175; Part 97 p. 21, both image-verified) | 1986 physical inventory says "money recovered … in 1981" (Part 97 p. 100, image-verified) | open — both readings image-verified; needs another record naming the recovery date for this inventory; do not resolve by preference |
 
 **Candidates to test** (not yet conflicts — at least one side not read on an image):
 
