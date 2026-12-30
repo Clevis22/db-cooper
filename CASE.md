@@ -31,7 +31,7 @@ Items **documented in file** so far (Round 01 readings were OCR/text-layer only;
 | C02 | The Bureau prepared and distributed a "ransom list" of serial numbers of the $20 bills paid to the hijacker, thirty-four pages in length. | **Round 02:** the list itself — 29 Nov 1971 cover letter and printed pp. 1–34 — is Vault **Part 55 pp. 158–192** (image-verified cover and page headers). Earlier OCR announcements: Parts 01, 02, 06, 08 ("RANSOM LIST, THIRTY FOUR PAGES IN LENGTH"; "10,000 $20 bills"). Registered as [E02](EVIDENCE.md#e02). | documented in file (image-verified, Round 02) |
 | C03 | A 1972 criminal information charged William John "Jack" Lewis and Donald Sylvester Murphy over a scheme to copy $20 bills carrying serial numbers from the ransom list, to defraud Karl Fleming of *Newsweek*. | Part 01 and Part 04 (OCR). Registered as [E12](EVIDENCE.md#e12). | documented in file (OCR; page images pending) |
 | C04 | A newspaper clipping in the file reports "$5,800 in $20 bills, the only money recovered from the skyjacking". | Part 01 clipping (OCR). Registered as [E03](EVIDENCE.md#e03). | documented in file (OCR; page images pending) |
-| C05 | Four $20 bills recovered in the Tena Bar/Columbia River find — specimens Q60–Q63 — carried serials G03072381B, L10919321A, L55066857A and L32987392A (series 1969). | Part 70 p. 175 (Lab report 18 Mar 1980, image-verified; duplicate copy p. 182); repeated in Part 97 p. 21 (4 Nov 1982 letter, image-verified) and Part 97 p. 100 (1986 inventory, image-verified). | documented in file (image-verified) |
+| C05 | Four $20 bills documented as Lab specimens Q60–Q63 (18 Mar 1980 report) carry serials G03072381B, L10919321A, L55066857A and L32987392A (series 1969). The 4 Nov 1982 letter lists the same four serials among bills said to be found 10 Feb 1980 in Columbia River sand; the 1986 inventory lists them in a clear plastic folder. **Custody link qualified:** the Lab report says specimens received **3 Feb 1980**, before the stated discovery date of 10 Feb 1980 (see DC-01); a submission/receipt record explaining the date has not been found. | Part 70 p. 175 (Lab report 18 Mar 1980, image-verified; duplicate copy p. 182); Part 97 p. 21 (4 Nov 1982 letter, image-verified); Part 97 p. 100 (1986 inventory, image-verified). | documented in file (image-verified; custody dates in conflict, DC-01) |
 | C06 | All four Q60–Q63 serials appear on the FBI's 29 Nov 1971 ransom list, exactly: list pp. 4, 11, 30 and 19 respectively. | Part 55 pp. 162, 169, 188, 177 (image-verified), against C05. See [Round 02](research/02-ransom-list.md). | documented in file (image-verified) |
 
 **Reported only** (not yet checked against a primary record): the aircraft type and routing; the $200,000 ransom figure as paid; passengers released at Seattle-Tacoma; the number and types of parachutes supplied; the drop zone; the failure to identify the hijacker.
@@ -40,16 +40,16 @@ Items **documented in file** so far (Round 01 readings were OCR/text-layer only;
 
 | ID | Conflict | Side A | Side B | Status |
 |---|---|---|---|---|
-| — | No verified two-source conflict recorded yet. | — | — | open |
+| DC-01 · Custody dates, Q60–Q63 | Lab report says "Specimens received February 3, 1980" (Part 70 pp. 175, 182, image-verified; duplicate copies) | 1982 letter says "On February 10, 1980, approximately 290 $20 bills were located in the sand of the Columbia River" (Part 97 p. 21, image-verified) | open — receipt precedes discovery by seven days; needs a submission/receipt record or explanation; do not resolve by preference |
+| DC-02 · Year the money was recovered | 1980 Lab report and 1982 letter place the find/receipt in February 1980 (Part 70 p. 175; Part 97 p. 21, both image-verified) | 1986 physical inventory says "money recovered … in 1981" (Part 97 p. 100, image-verified) | open — both readings image-verified; needs another record naming the recovery date for this inventory; do not resolve by preference |
 
-**Candidates to test** (not yet conflicts — neither side read on an image):
+**Candidates to test** (not yet conflicts — at least one side not read on an image):
 
 | Candidate | One statement | Other statement | Check |
 |---|---|---|---|
 | DC-c1 · Jump time | Part 04 (11/27/71 teletype, OCR) refers to "lights on the plane going off, from 8:00 to 8:15 PM" | The exact jump time(s) stated in the cockpit/crew record and later reports | Read [E07](EVIDENCE.md#e07) timeline; compare times and time zones |
 | DC-c2 · Parachutes | Number and types of chutes supplied per Parts 10/11/53/64 (OCR) | Which chute the hijacker is said to have taken; the "dummy" chute's status per Parts 18/71/75 | Read [E04](EVIDENCE.md#e04) rows on images |
-| DC-c3 · Ransom-list page count | Part 01/02/08 announcement: 34 pages | Part 06 clipping: 34 pages; Part 55 list has printed pp. 1–34 (image-verified headers 1, 4, 11, 19, 30, 34) | Closed as apparent only (agreed): no conflict; 34 pages confirmed in Round 02 |
-| DC-c4 · Year the money was recovered | 1982 letter and 1980 Lab report place the find/receipt in February 1980 (Part 97 p. 21 image-verified; Part 70 p. 175) | 1986 physical inventory says "money recovered … in 1981" (Part 97 p. 100, image-verified) | Candidate, one-source typo vs different proceeding; both readings image-checked; do not resolve by preference; needs another record naming the recovery date for this inventory |
+| DC-c3 · Ransom-list page count | Part 01/02/08 announcement: 34 pages (OCR, not image-read) | Part 06 clipping: 34 pages (OCR); Part 50 letter: "34 pages" (OCR); Part 55 list has printed pp. 1–34 (image-verified headers 1, 4, 11, 19, 30, 34) | Part 55 supports a 34-page count (image-verified); comparison to the announcement/clipping side remains pending image check — keep open until those are read |
 
 ## What the file does **not** establish (so far)
 

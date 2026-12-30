@@ -1,6 +1,6 @@
 # AI error register
 
-No prospective rounds have been scored yet; Round 02 has one pre-publication correction logged (AI-001). An incomplete log is not evidence of perfect accuracy.
+No prospective rounds have been scored yet; Round 02 has three corrections logged (AI-001–AI-003: one pre-publication OCR fix and two caught by review). An incomplete log is not evidence of perfect accuracy.
 
 Log material errors even if caught before merge. A material error changes a claim, locator, interpretation, search result or decision. A disagreement between historical records belongs in the [case register](CASE.md); misrepresenting that disagreement belongs here. Link both if applicable.
 
@@ -35,4 +35,32 @@ Evidence for the correction or dismissal: Page images at Part 55 pp. 162, 169, 1
 Impact on other claims, datasets and reports: None on the published draft — readings were corrected before the first commit; the report relies on image-verified readings only. Raw OCR would not have established three of four list matches.
 Correction PR / revision / independent recheck: This Round 02 PR; independent human recheck pending with owner review.
 Prevention step and how to test it: For any serial, name or date claim, crop and read the page image; never fill a damaged character from an expected match; treat duplicate copies as the same source and compare image quality. Test: re-read the four match rows and the 13-serial 1982 letter from the images without using OCR.
+```
+
+### AI-002
+
+```text
+ID / round / issue / first affected revision: AI-002 / Round 02 / #4 / 3d46e99
+Status: corrected
+Type: missed evidence
+Original claim and public locator: First draft linked the Q60–Q63 specimens to the 10 Feb 1980 Columbia River find without flagging that the 18 Mar 1980 Lab report says "Specimens received February 3, 1980" (Part 70 pp. 175, 182), placing receipt seven days before the stated discovery; C05 and the summary stated the custody link unqualified.
+How detected and by whom (agent, human, script): Owner PR review (Clevis22 agent review, not the pending human audit), 2026-12-30.
+Evidence for the correction or dismissal: Image-verified dates: Part 70 p. 175 "Specimens received February 3, 1980"; Part 97 p. 21 "On February 10, 1980, approximately 290 $20 bills were located in the sand of the Columbia River."
+Impact on other claims, datasets and reports: C05 qualified; DC-01 logged in CASE.md; summary and documents table qualify the custody link pending a submission/receipt record. Serial comparison C06 unchanged.
+Correction PR / revision / independent recheck: This Round 02 PR, second commit; independent human recheck pending.
+Prevention step and how to test it: Extract and compare every date in a custody chain (receipt, discovery, transfer, inventory) before asserting a link; record conflicts as separate DC entries. Test: re-read the Lab report and 1982 letter dates from the images and confirm DC-01 remains open.
+```
+
+### AI-003
+
+```text
+ID / round / issue / first affected revision: AI-003 / Round 02 / #4 / 3d46e99
+Status: corrected
+Type: other (evaluation-score misclassification)
+Original claim and public locator: First-draft scorecard in research/02-ransom-list.md presented the 4/4 image match as "Reading accuracy — 4/4 exact" and "Citation support — 4/4 target serials matched to images", and described the 1982 letter and 1986 inventory as independent repeats; it also lacked page-level agent results for the fixed sample before review.
+How detected and by whom (agent, human, script): Owner PR review (Clevis22 agent review), 2026-12-30.
+Evidence for the correction or dismissal: AI-EVALUATION.md defines reading accuracy against independent human transcription and separates source checks from agent-only checks; the review noted the three recovered-bill records may share origin.
+Impact on other claims, datasets and reports: Scorecard now marks independent reading accuracy and human citation support unmeasured; treats the three records as records, not independent readings; adds research/02-sample-log.md with page-level OCR/text-layer results for the 40-page fixed sample before human review; unchanged serial comparison.
+Correction PR / revision / independent recheck: This Round 02 PR, second commit; human review still pending.
+Prevention step and how to test it: Do not label cross-document agreement as reading accuracy; state the denominator and who measured it; preserve agent page-level sample results (including no-hits) in the repo before human feedback. Test: check every scorecard row has an explicit measured/unmeasured/pending label and a denominator.
 ```
